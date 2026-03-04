@@ -1,0 +1,21 @@
+customer_id,customer_name,city,lifetime_value
+1,Customer_1,New York,1170
+2,Customer_2,Seattle,4259
+3,Customer_3,New York,9897
+4,Customer_4,Seattle,8467
+5,Customer_5,New York,5268
+6,Customer_6,New York,7818
+7,Customer_7,Chicago,3851
+8,Customer_8,Chicago,1530
+9,Customer_9,Chicago,2182
+10,Customer_10,New York,8164
+11,Customer_11,Austin,6955
+12,Customer_12,Chicago,4280
+13,Customer_13,Seattle,6086
+14,Customer_14,Austin,3114
+15,Customer_15,Chicago,2814
+16,Customer_16,Chicago,2442
+17,Customer_17,Seattle,8761
+18,Customer_18,Chicago,3684
+19,Customer_19,Austin,3459
+20,Customer_20,Austin,9881
